@@ -1,9 +1,9 @@
-# 👛 Wallet
+# 👛 Expense Tracker
 
 ![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Swing](https://img.shields.io/badge/GUI-Java%20Swing-5382A1?style=flat-square)
 
-A simple personal expense tracker with a desktop GUI built in **Java Swing**. Add deposits, log your spending by category and always know how much cash you have left. 💸
+A simple personal expense tracker (the app is called **Wallet**) with a desktop GUI built in **Java Swing**. Add deposits, log your spending by category and always know how much cash you have left. 💸
 
 Building it was my hands-on practice with Swing frames, panels, buttons and event listeners.
 
