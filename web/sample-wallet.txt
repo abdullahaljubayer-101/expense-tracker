@@ -1,0 +1,6 @@
+Deposit: 30000
+Transportation: 2400
+Shopping: 5200
+Meal: 7600
+Utility: 3100
+Other: 900

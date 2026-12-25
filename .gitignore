@@ -1,11 +1,17 @@
 # Compiled output
 out/
+dist/
 *.class
+*.jar
 
-# IntelliJ IDEA settings (the .iml module file is kept so the project opens as-is)
+# Your own amounts, saved while using the app
+data/
+
+# IDE files
 .idea/
+*.iml
+.vscode/
 
-# OS / editor files
+# OS files
 .DS_Store
 Thumbs.db
-.vscode/

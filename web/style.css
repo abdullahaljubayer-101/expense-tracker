@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --background: #f7f7f5;
+  --text: #1f2421;
+  --muted: #5d6660;
+  --line: #dcdfda;
+  --accent: #2b5ca8;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+}
+
+a {
+  color: var(--accent);
+}
+
+#app {
+  width: 820px;
+  height: 870px;
+  margin: 24px 1px;
+}
+
+#app .cjTitleBarText {
+  color: #fff;
+}
+
+.status {
+  margin-top: 20px;
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+footer {
+  margin-top: 24px;
+  font-size: 0.9375rem;
+}

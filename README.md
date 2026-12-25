@@ -1,40 +1,69 @@
 # 👛 Expense Tracker
 
-![Java](https://img.shields.io/badge/Language-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/GUI-Java%20Swing-5382A1?style=flat-square)
+<p>
+  <img alt="Java 17+" src="https://img.shields.io/badge/Java-17+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="Java Swing" src="https://img.shields.io/badge/desktop_app-Java_Swing-2B5CA8?style=for-the-badge">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3FB950?style=for-the-badge">
+</p>
 
-A simple personal expense tracker (the app is called **Wallet**) with a desktop GUI built in **Java Swing**. Add deposits, log your spending by category and always know how much cash you have left. 💸
+A small desktop app that works like a wallet. Add the money you get, add what you spend, and always see how much is left.
 
-Building it was my hands-on practice with Swing frames, panels, buttons and event listeners.
+I built the first version in Java in 2022 to practice making windows and buttons, and later gave it a cleaner design.
 
----
+### 🔗 [Try the live demo](https://abdullahaljubayer-101.github.io/expense-tracker/)
 
-## ✨ Features
+It runs in your browser, nothing to install. It works best on a computer, and the first load can take up to a minute.
 
-- 💰 **Deposit** money and see your total deposit
-- 🧾 **Add costs** under 5 categories: Transportation, Smoking, Meal, Utility and Other
-- 📊 **Live totals**: Total Deposit, Total Cost and In Cash update instantly
-- 🔍 **Cost Details** popup with a category-by-category breakdown
-- 🧹 **Clear** button to reset everything
-- 💾 Data is saved in `costDetails.txt`, so it's still there next time you open the app
+## 📸 Screenshot
 
-## 🚀 Run it
+![Wallet window with deposits, costs and a list of categories](screenshots/wallet.png)
 
-Make sure you run it from the `Wallet` folder, because the app reads `costDetails.txt` from the working directory.
+## ✨ What it does
+
+- 💰 Add a deposit
+- 🧾 Add a cost under Transportation, Shopping, Meal, Utility or Other
+- 📊 See your total deposit, total cost and cash update right away
+- 🔍 See how much of your spending went to each category
+- 🧹 Set everything back to 0 with one button
+- 💾 Your amounts are saved, so they are still there next time
+
+## 🚀 Run it on your computer
+
+You need [Java 17 or newer](https://adoptium.net).
 
 ```bash
-cd Wallet
-javac -d out src/Wallet.java
-java -cp out Wallet
+git clone https://github.com/abdullahaljubayer-101/expense-tracker.git
+cd expense-tracker
+javac -d out -sourcepath src src/Main.java
+java -cp out Main
 ```
 
-Or open the `Wallet` folder in **IntelliJ IDEA** and run `Wallet.java`.
+Your amounts are saved in `data/wallet.txt` on your own computer.
 
-## 🛠️ Built with
+## 📂 What's inside
 
-- ☕ Java
-- 🖼️ Java Swing (`JFrame`, `JPanel`, `JComboBox`, `JOptionPane`)
-- 📄 Plain text file storage
+```text
+expense-tracker/
+├── src/
+│   ├── Main.java   # starts the app
+│   ├── ui/         # the window and its design
+│   ├── store/      # reads and writes the file
+│   └── model/      # the wallet and the categories
+├── web/            # puts the same app on a web page
+└── screenshots/
+```
+
+## 🧠 What I practiced
+
+- Building a window with Java Swing
+- Reacting to buttons and the Enter key
+- Saving and loading data from a text file
+
+The live demo is built with [CheerpJ](https://cheerpj.com), which runs Java in the browser.
+
+## 📄 License
+
+[MIT](LICENSE). You are free to use, change and share this code.
 
 ---
 
